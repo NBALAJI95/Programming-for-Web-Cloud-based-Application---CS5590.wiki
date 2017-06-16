@@ -14,5 +14,8 @@
 ## Remote push
 ![Push](https://github.com/NBALAJI95/Programming-for-Web-Cloud-based-Application---CS5590/blob/master/Assignments/Lab%201/Documentation/pushing.png)
 
+## Youtube video
+[Git Basics](https://www.youtube.com/watch?v=khbzgVBgEAk&t=35s)
+
 ## Final Output
 ![OP](https://github.com/NBALAJI95/Programming-for-Web-Cloud-based-Application---CS5590/blob/master/Assignments/Lab%201/Documentation/repoCreation.png)
