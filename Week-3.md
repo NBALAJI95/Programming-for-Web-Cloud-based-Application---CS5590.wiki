@@ -1,1 +1,3 @@
-#week3 
+![1](https://github.com/NBALAJI95/Programming-for-Web-Cloud-based-Application---CS5590/blob/master/Assignments/Lab%203/Documentation/2017-06-30.png)
+![2](https://github.com/NBALAJI95/Programming-for-Web-Cloud-based-Application---CS5590/blob/master/Assignments/Lab%203/Documentation/2017-06-30%20(1).png)
+![3](https://github.com/NBALAJI95/Programming-for-Web-Cloud-based-Application---CS5590/blob/master/Assignments/Lab%203/Documentation/2017-06-30%20(2).png)
